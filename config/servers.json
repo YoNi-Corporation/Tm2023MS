@@ -1,0 +1,15 @@
+{
+  "_readme": "address = IP/Hostname",
+  "servers": [
+    {
+      "name":        "",
+      "address":     "DEDICATED-SERVER-IP",
+      "port":        2350,
+      "login":       "server1",
+      "comment":     "",
+      "nb_players":  0,
+      "max_players": 16,
+      "password":    ""
+    }
+  ]
+}
